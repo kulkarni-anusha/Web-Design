@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Famous Internet Cats</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://kit.fontawesome.com/653b2ae769.js" crossorigin="anonymous"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <a href="#main" class="skip-tocontent">Skip to main content</a>
+    <div id="root">
+        <header class="header">
+            <div class="header-logo">
+                <a href="index.html"><img src="images/logo.jpg" alt="grey and white cat sleeping"></a>
+            </div>
+
+            <div class="header-title">
+                <h1>Famous Internet Cats</h1>
+            </div>
+
+
+            <nav class="header-menu">
+                <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">
+                    <i class="fa-sharp fa-solid fa-bars"></i>
+                </button>
+                <div id="menu-dropdown" class="dropdown-content">
+                    <a href="index.html">Home</a>
+                    <a href="cats.html">Famous Cats</a>
+                    <a href="events.html">Cat Events</a>
+                    <a href="facts.html">Cat Facts</a>
+                </div>
+
+            </nav>
+
+        </header>
+
+        <main class="main" id="main">
+            <div class="cards">
+
+                <div class="card">
+                    <h3 class="card-title">Jorts</h3>
+                    <img src="images/card1.png" alt="Fluffy white cat named sitting by a plant">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore
+                        magna aliqua.</p>
+                    <p> <button class="card-link" type="button">Subscribe</button>to learn more.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Jean</h3>
+                    <img src="images/card2.png" alt="Striped tabby cat named lounging on a couch">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore
+                        magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                        ex ea commodo consequat. </p>
+                    <p> <button class="card-link" type="button">Subscribe</button>to learn more.</p>
+
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Maru</h3>
+                    <img src="images/card3.jpg" alt="Orange and white cat named sitting on a wooden path">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore
+                        magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                        ex ea commodo consequat. </p>
+                    <p> <button class="card-link" type="button">Subscribe</button>to learn more.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Nyancat</h3>
+                    <img src="images/card4.jpg" alt="Gray fluffy cat with a serious expression">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore
+                        magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                        ex ea commodo consequat. </p>
+                    <p> <button class="card-link" type="button">Subscribe</button>to learn more.</p>
+
+
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Grumpy Cat</h3>
+                    <img src="images/card5.jpg" alt="Cat with a grumpy expression">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore
+                        magna aliqua.</p>
+                    <p> <button class="card-link" type="button">Subscribe</button>to learn more.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Lil Bub</h3>
+                    <img src="images/card6.jpg" alt="Wide-eyed cat with tongue out">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore
+                        magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                        ex ea commodo consequat. </p>
+                    <p> <button class="card-link" type="button">Subscribe</button>to learn more.</p>
+                </div>
+
+            </div>
+
+            <dialog class="modal">
+                <form id="form" class="form" method="POST" action="/Subscribe">
+
+                    <h2>Subscribe to the latest Mews!</h2>
+
+                    <div class="form-control">
+                        <label for="email">Email: <span class="required-label">*required</span></label>
+                        <input type="text" id="email" name="email" class="email" placeholder="Enter email">
+                        <small id="email-error">This field is required</small>
+                        <small id="email-error2">Email should contain "@"</small>
+                    </div>
+
+                    <div class="form-control">
+                        <label for="email2">Confirm Email: <span class="required-label">*required</span></label>
+                        <input type="text" id="email2" name="email2" class="email2" placeholder="Enter email again">
+                        <small id="email2-error">Enter the same Email</small>
+                    </div>
+
+                    <div class="form-btns">
+                        <button class="subcribe-btn" type="submit">Subscribe</button>
+                        <button class="cancel-btn" type="button">Cancel</button>
+                    </div>
+                    <p class="form-note"><span class="required">*</span> <i>Indiactes required fields</i></p>
+                </form>
+            </dialog>
+
+        </main>
+
+        <footer>
+            <div class="footer-items">
+                <a href="privacypolicy.html">Privacy Policy</a>
+                <a href="workforus.html">Work for Us</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="socialmedia.html">Social Media</a>
+            </div>
+        </footer>
+
+    </div>
+</body>
+
+</html>

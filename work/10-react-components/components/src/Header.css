@@ -1,0 +1,65 @@
+.header {
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.header-logo-title {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    width: 70px;
+    height: 70px;
+    margin-right: 0.5rem;
+    padding-left: 2rem;
+}
+
+.header-title {
+    color: white;
+}
+
+.header-nav {
+    display: flex;
+    gap: 0.5rem;  
+    padding-right: 2rem;
+}
+
+.nav-item {
+    position: relative;
+    z-index: 2;
+}
+
+.header-nav button {
+    color: white;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.header-nav button:hover {
+    color: var(--secondary-color);
+}
+
+.click-message {
+    position: absolute;
+    top: 150%;
+    transform: translateX(-50%);
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    text-align: center;
+    z-index: 1000;
+    background: none;  
+    border-radius: 0; 
+}

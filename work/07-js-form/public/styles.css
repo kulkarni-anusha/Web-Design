@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #003729;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+main {
+    flex: 1;
+    max-width: 700px;
+    margin: 20px auto;
+    width: 100%;
+    padding: 0 20px;
+}
+
+footer {
+    background-color: #003729;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.input-container {
+    position: relative;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 10px;
+}
+
+.checkbox-label {
+    margin: 0;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+input[type="text"].error {
+    border-color: #dc3545;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #003729;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #256F5C;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: -20px;
+}
+
+.required {
+    color: #dc3545;
+}
+
+p{
+    color: #dc3545;
+    font-size: 12px;
+}
+
+.privacy {
+    color: #FFFFFF;
+}
+
+.privacy:hover {
+    color: #256F5C;
+}
+
+@media (min-width: 40rem) {
+    .form-group {
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .form-group label:not(.checkbox-label) {
+        flex: 1;
+        margin-bottom: 0;
+        margin-right: 10px;
+        padding-top: 10px;
+    }
+
+    .form-group .input-container {
+        flex: 2;
+    }
+
+    .checkbox-wrapper {
+        margin-left: 33.33%;
+    }
+}

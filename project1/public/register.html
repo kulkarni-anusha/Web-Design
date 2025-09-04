@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register for Dog Updates</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="images/logo.png" alt="Cute dog logo" class="logo">
+        </a>
+        <h1>Join the Canine Club!</h1>
+        <nav>
+            <ul>
+                <li><a href="register.html" class="dropdown-toggle">Menu</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="future.html">Future Plans</a></li>
+                    </ul>
+                </li>
+                <li><a href="register.html" class="dropdown-toggle">External Links</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="https://en.wikipedia.org/wiki/Dog">Wikipedia</a></li>
+                        <li><a href="https://www.puppyspot.com/">Find your Pup</a></li>
+                        <li><a href="https://www.petsmart.com/">Pet Supplies</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <form action="/register" method="POST" class="registration-form">
+            <div class="form-group">
+                <label for="name">Name: <span class="required">*</span></label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email: <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Your Canine Companion:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="have-dog" name="have_dog" value="yes">
+                    <label for="have-dog">I have a furry friend</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="future-dog" name="future_dog" value="yes">
+                    <label for="future-dog">Planning to adopt</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="favorite-breed">Favorite Breed:</label>
+                <select id="favorite-breed" name="favorite_breed">
+                    <option value="">Choose your top dog</option>
+                    <option value="labrador">Labrador</option>
+                    <option value="german-shepherd">German Shepherd</option>
+                    <option value="golden-retriever">Golden Retriever</option>
+                    <option value="bulldog">Bulldog</option>
+                    <option value="beagle">Beagle</option>
+                    <option value="poodle">Poodle</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="dog-experience">Pet Experience Level:</label>
+                <select id="dog-experience" name="dog_experience">
+                    <option value="">Select your expertise</option>
+                    <option value="newbie">New</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="expert">Expert</option>
+                    <option value="professional">Professional</option>
+                </select>
+            </div>
+            
+            <button type="submit">Join the Pack!</button>
+            <p><span class="required-label">*</span> <i>required fields</i></p>
+        </form>
+
+        <section class="benefits">
+            <h2>Benefits of Joining</h2>
+            <ul>
+                <li>Exclusive access to dog care tips</li>
+                <li>Monthly newsletter with latest canine news</li>
+                <li>Discounts on local pet services</li>
+                <li>Invitations to dog-friendly events</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Woof World. All rights reserved. <a href="register.html" class="privacy">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>

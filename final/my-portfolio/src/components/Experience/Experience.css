@@ -1,0 +1,14 @@
+.panels {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+  align-items: center;
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+h2 {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 15px 5px;
+}

@@ -1,0 +1,29 @@
+logo: own image - Anusha Kulkarni
+card1: own image - Anusha Kulkarni
+card2: own image - Anusha Kulkarni
+card3: own image - Anusha Kulkarni
+card4: own image - Anusha Kulkarni
+card5 own image - Anusha Kulkarni
+card6: own image - Anusha Kulkarni
+profile: own image - Anusha Kulkarni
+
+Devicon icons from iconify - https://github.com/devicons/devicon/blob/master/LICENSE
+
+react - Devicon iconify icon - free for commercial use
+angular - Devicon iconify icon - free for commercial use
+java - Devicon iconify icon - free for commercial use
+mysql - Devicon iconify icon - free for commercial use
+html - Devicon iconify icon - free for commercial use
+css - Devicon iconify icon - free for commercial use
+java - Devicon iconify icon - free for commercial use
+pyhton - Devicon iconify icon - free for commercial use
+
+up arrow: google icon
+down arrow: google icon
+menu: google icon
+
+panel1: Photo by <a href="https://unsplash.com/@andrewtneel?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Andrew Neel</a> on <a href="https://unsplash.com/photos/girl-wearing-grey-long-sleeved-shirt-using-macbook-pro-on-brown-wooden-table-ute2XAFQU2I?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+panel2: Photo by <a href="https://unsplash.com/@firsara?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Fabian Irsara</a> on <a href="https://unsplash.com/photos/person-using-macbook-pro-67l-QujB14w?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+panel3: Photo by <a href="https://unsplash.com/@glenncarstenspeters?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Glenn Carstens-Peters</a> on <a href="https://unsplash.com/photos/person-using-macbook-pro-npxXWgQ33ZQ?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+panel4: Photo by <a href="https://unsplash.com/@christinhumephoto?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Christin Hume</a> on <a href="https://unsplash.com/photos/person-sitting-front-of-laptop-mfB1B1s4sMc?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      

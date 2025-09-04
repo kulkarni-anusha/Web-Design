@@ -1,0 +1,12 @@
+.projects-content {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.title {
+  margin-bottom: 15px;
+  text-align: left;
+  padding: 0 10px;
+}

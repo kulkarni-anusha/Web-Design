@@ -1,0 +1,624 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --error-color: #e74c3c;
+}
+
+html,
+body {
+    background-color: papayawhip;
+    font-family: sans-serif;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.skip-tocontent {
+    position: absolute;
+    left: -9999px;
+    z-index: 999;
+    padding: 0;
+    background-color: grey;
+    color: white;
+    opacity: 0;
+    text-decoration: none;
+}
+
+.skip-tocontent:focus {
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 1;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#root {
+    display: contents;
+}
+
+
+.header {
+    background-color: burlywood;
+    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    justify-content: center;
+}
+
+.header-logo {
+    cursor: pointer;
+    filter: grayscale(100%);
+    grid-column: span 4;
+    display: flex;
+    align-items: center;
+}
+
+.header-logo img {
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+.header-title {
+    grid-column: span 4;
+    text-align: center;
+}
+
+.menu-btn {
+    display: none;
+}
+
+.header-menu {
+    grid-column: span 12;
+}
+
+.dropdown-content {
+    display: flex;
+    justify-content: space-around;
+}
+
+.dropdown-content a {
+    padding: 1rem;
+    border-radius: 5px;
+    position: relative;
+}
+
+.dropdown-content a:hover {
+    background-color: dodgerblue;
+    color: white;
+}
+
+
+main {
+    padding: 2rem;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-title {
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+}
+
+.card {
+    grid-column: span 4;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #eeeeee;
+    padding: 0.5rem;
+}
+
+.card img {
+    height: 200px;
+    width: 200px;
+    margin-bottom: 0.5rem;
+}
+
+.card-link {
+    border: none;
+    cursor: pointer;
+    color: blue;
+    text-decoration: underline;
+    font-size: 1rem;
+    background-color: none;
+}
+
+
+.event-cards {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    row-gap: 10px;
+}
+
+.event-card1,
+.event-card2 {
+    grid-column: span 12;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #eeeeee;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.event-cards h2 {
+    text-align: center;
+}
+
+.event-card1 img {
+    width: 200px;
+    height: 200px;
+    float: right;
+    margin-right: 2rem;
+}
+
+.event-card2 img {
+    width: 200px;
+    height: 200px;
+    float: left;
+    margin-right: 10px;
+}
+
+footer {
+    background-color: burlywood;
+    padding: 1rem;
+}
+
+.footer-items {
+    display: flex;
+    justify-content: space-around;
+}
+
+footer a {
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+footer a:hover {
+    outline: 2px solid white;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px blue;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    overflow: auto;
+}
+
+.form {
+    max-width: 400px;
+    background-color: white;
+    border: 1px solid black;
+    padding: 1rem;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    box-sizing: border-box;
+}
+
+.form h3 {
+    text-align: left;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.form-control {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.form-control label {
+    margin-bottom: 0;
+}
+
+.form-control input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.form-control small {
+    color: var(--error-color);
+    position: absolute;
+    left: 0;
+    margin-top: 4.3rem;
+    visibility: hidden;
+}
+
+.form-control.error input {
+    border: 1px solid red;
+}
+
+.form input {
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-top: 0.5rem;
+}
+
+.form-note {
+    color: red;
+    font-size: 0.8rem;
+}
+
+.required {
+    color: red;
+    font-size: 0.8rem;
+}
+
+.error {
+    border-color: var(--error-color);
+    outline: 3px solid var(--error-color);
+}
+
+
+.form-control.error small {
+    visibility: visible;
+}
+
+.form-btns {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.subcribe-btn {
+    cursor: pointer;
+    background-color: lime;
+    border: 1px solid black;
+    color: black;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    min-width: 100px;
+}
+
+.cancel-btn {
+    cursor: pointer;
+    background-color: lightcoral;
+    border: 1px solid black;
+    color: black;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    min-width: 100px;
+}
+
+
+.required-label {
+    color: black;
+    font-style: italic;
+}
+
+
+.form-control.error .required-label {
+    color: red;
+}
+
+p {
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.accordion {
+    width: 700px;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+
+}
+
+.accordion-btn {
+    background-color: burlywood;
+    color: black;
+    cursor: pointer;
+    padding: 1rem;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    transition: 0.4s;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-btn:hover {
+    background-color: dodgerblue;
+}
+
+.accordion-btn .fa-chevron-down {
+    transition: transform 0.3s ease;
+}
+
+.accordion-btn.active .fa-chevron-down {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    padding: 0 1rem;
+    background-color: #eeeeee;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+}
+
+.carousel {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 1rem 1rem;
+    perspective: 1000px;
+}
+
+.carousel-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+}
+
+.carousel-image {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    left: 25px;
+    top: 25px;
+    border: 2px solid #000;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.carousel-image:nth-child(1) {
+    transform: rotateY(0deg) translateZ(250px);
+}
+
+.carousel-image:nth-child(2) {
+    transform: rotateY(90deg) translateZ(250px);
+}
+
+.carousel-image:nth-child(3) {
+    transform: rotateY(180deg) translateZ(250px);
+}
+
+.carousel-image:nth-child(4) {
+    transform: rotateY(270deg) translateZ(250px);
+}
+
+.carousel-btn-prev,
+.carousel-btn-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn-prev {
+    left: -200px;
+}
+
+.carousel-btn-next {
+    right: -200px;
+}
+
+.carousel-btn-prev i,
+.carousel-btn-next i {
+    font-size: 1rem;
+}
+
+@media (max-width: 44rem) {
+    .header-logo {
+        grid-column: span 4;
+    }
+
+    .header-title {
+        text-align: center;
+        grid-column: span 4;
+    }
+
+    .header-title h1 {
+        white-space: nowrap;
+    }
+
+    .header-menu {
+        position: relative;
+        grid-column: span 4;
+        display: flex;
+        justify-content: end;
+    }
+
+    .menu-btn {
+        background-color: burlywood;
+        color: black;
+        font-size: 1rem;
+        border: none;
+        cursor: pointer;
+        padding: 1rem;
+        display: block;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        top: 100%;
+        background-color: burlywood;
+        min-width: 120px;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .dropdown-content a {
+        padding: 0.5rem 1rem;
+        display: block;
+        white-space: nowrap;
+        width: fit-content;
+    }
+
+    .dropdown-content a:hover {
+        background-color: dodgerblue;
+    }
+
+    .show {
+        display: block;
+    }
+
+    .card {
+        grid-column: span 12;
+        align-items: flex-start;
+    }
+
+    .event-cards {
+        row-gap: 0.5rem;
+    }
+
+    .event-card1,
+    .event-card2 {
+        margin-bottom: 0;
+    }
+
+    .event-card1 img {
+        width: 125px;
+        height: 125px;
+        float: right;
+        margin-right: 0;
+    }
+
+    .event-card2 img {
+        width: 125px;
+        height: 125px;
+        float: left;
+        margin-right: 10px;
+    }
+
+    .footer-items {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-items a {
+        margin-bottom: 0;
+    }
+
+    .form {
+        width: 400px;
+    }
+
+    .form-control {
+        grid-template-columns: unset;
+        max-width: unset;
+    }
+
+    .form-btns {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .form-control small {
+        color: var(--error-color);
+        position: absolute;
+        left: 1%;
+        visibility: hidden;
+    }
+
+    .accordion {
+        width: 550px;
+        margin-top: 1rem;
+        margin-bottom: 2rem;
+
+    }
+
+    .carousel {
+        position: relative;
+        width: 150px;
+        height: 150px;
+        margin: 1rem 1rem;
+        perspective: 1000px;
+    }
+
+    .carousel-image {
+        width: 150px;
+        height: 150px;
+        left: calc((200px - 150px) / 2);
+        top: calc((200px - 150px) / 2);
+        border-width: 1.5px;
+        box-shadow: none;
+    }
+
+    .carousel-image:nth-child(1) {
+        transform: rotateY(0deg) translateZ(150px);
+    }
+
+    .carousel-image:nth-child(2) {
+        transform: rotateY(90deg) translateZ(150px);
+    }
+
+    .carousel-image:nth-child(3) {
+        transform: rotateY(180deg) translateZ(150px);
+    }
+
+    .carousel-image:nth-child(4) {
+        transform: rotateY(270deg) translateZ(150px);
+    }
+
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .event-card1:hover {
+        border: 2px solid blue;
+    }
+
+    .event-card2:hover {
+        border: 2px solid blue;
+    }
+
+    .accordion-btn,
+    .accordion-content {
+        transition: all 0.4s ease-out;
+    }
+}

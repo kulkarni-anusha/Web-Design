@@ -1,0 +1,22 @@
+logo: copyright (Anusha Kulkarni - added the square frame and transperant background) Photo by <a href="https://unsplash.com/@vedanthravi?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Vedanth Ravi</a> on <a href="https://unsplash.com/photos/yellow-labrador-retriever-showing-tongue-hCTKIaqByCg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card1: Photo by <a href="https://unsplash.com/@gurysimrat?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Gursimrat Ganda</a> on <a href="https://unsplash.com/photos/person-holding-short-coated-white-and-black-puppy-_eV65AZ-t4M?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card2: Photo by <a href="https://unsplash.com/@kvnsbl?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Kevin Seibel</a> on <a href="https://unsplash.com/photos/a-black-and-brown-dog-laying-on-the-floor-zdjP6EH3ucY?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card3: Photo by <a href="https://unsplash.com/@belart84?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Artem Beliaikin</a> on <a href="https://unsplash.com/photos/tricolor-beagle-on-white-sand-during-daytime-Q43GoZ9JC-g?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card4: Photo by <a href="https://unsplash.com/@jaywennington?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Jay Wennington</a> on <a href="https://unsplash.com/photos/two-dogs-sitting-on-maroon-area-rug-CdK2eYhWfQ0?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card5: Photo by <a href="https://unsplash.com/@miaandersonphotography?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Mia Anderson</a> on <a href="https://unsplash.com/photos/long-coated-brown-puppy-selective-focus-photo-wxfZi8eYdEk?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card6: Photo by <a href="https://unsplash.com/@candrawes?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Chris Andrawes</a> on <a href="https://unsplash.com/photos/black-and-gray-long-coated-small-dog-biting-green-ball-on-green-grass-during-daytime-swU-qf9K9K0?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+card7: Photo by <a href="https://unsplash.com/@chewy?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Chewy</a> on <a href="https://unsplash.com/photos/black-and-white-short-coated-dog-eating-NOBRu2TAqcs?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+team-member1: Photo by <a href="https://unsplash.com/@leohoho?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Leohoho</a> on <a href="https://unsplash.com/photos/woman-in-teal-shirt-holding-brown-short-coated-dog-G51aJpv3cdo?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>  
+
+team-member1: Photo by <a href="https://unsplash.com/@zlucerophoto?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Zach Lucero</a> on <a href="https://unsplash.com/photos/mens-white-and-blue-gingham-dress-shirt-WjzZOaYvo_s?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+
+team-member3: Photo by <a href="https://unsplash.com/@jonatanbustos25?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Jonatan Bustos</a> on <a href="https://unsplash.com/photos/a-man-and-a-woman-holding-a-dog-in-a-room-P1Ku27zZJDs?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+  

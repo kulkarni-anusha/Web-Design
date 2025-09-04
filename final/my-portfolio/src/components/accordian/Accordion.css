@@ -1,0 +1,96 @@
+.accordion {
+  width: 100%;
+  max-width: 1250px;
+}
+
+.accordion-item {
+  margin: 30px;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 1rem;
+  background-color: #00372B;
+  color: white;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.accordion-arrow {
+  width: 20px;
+  height: 20px;
+  color: white;
+
+}
+
+.accordion-content {
+  padding: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.dark .accordion-content {
+  background-color: #323232;
+  color: white;
+}
+
+.accordion-content {
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.accordion-content p {
+  margin-bottom: 10px;
+}
+
+.accordion-content ul {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.accordion-content li {
+  margin-bottom: 8px;
+}
+
+.accordion-content strong {
+  color: #333;
+}
+
+.accordion-content p:first-of-type {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.accordion-content p:nth-of-type(2) {
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 44rem) {
+  .accordion {
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .accordion-item {
+    margin: 20px 0;
+  }
+
+  .projects-content {
+    padding: 20px;
+  }
+
+  .accordion-header {
+    font-size: 1rem;
+  }
+
+  .title {
+    padding: 0;
+  }
+}

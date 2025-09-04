@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1 class="site-title">Travel Explorer</h1>
+        <nav class="main-nav">
+            <button class="menu-button" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-menu">
+                Destinations
+                <span class="menu-icon">▼</span>
+            </button>
+            <ul id="dropdown-menu" class="dropdown-menu" role="menu">
+                <li role="none">
+                    <a href="paris.html" role="menuitem" tabindex="-1">European Tours</a>
+                </li>
+                <li role="none">
+                    <a href="sydney.html" role="menuitem" tabindex="-1">Sydney Adventures</a>
+                </li>
+                <li role="none">
+                    <a href="nyc.html" role="menuitem" tabindex="-1">Americas Explorer</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="featured-cards">
+            <article class="card">
+                <img src="images/card1.jpg" alt="Paris cityscape with Eiffel Tower" class="card-image">
+                <div class="card-content">
+                    <h2 class="card-title">Paris, France</h2>
+                    <p class="card-text">Experience the magic of the City of Light with our curated tours through
+                        historic neighborhoods and iconic landmarks.</p>
+                    <a href="paris.html" class="card-button">Learn More</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/card2.png" alt="Sydney Harbour, Australia at night" class="card-image">
+                <div class="card-content">
+                    <h2 class="card-title">Sydney Opera House, Australia</h2>
+                    <p class="card-text">Explore the Sydney Opera House through tours showcasing its iconic architecture
+                        and vibrant cultural performances.</p>
+                    <a href="sydney.html" class="card-button">Learn More</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/card3.jpg" alt="New York City skyline" class="card-image">
+                <div class="card-content">
+                    <h2 class="card-title">New York City, USA</h2>
+                    <p class="card-text">Explore the vibrant energy of New York City with our curated tours highlighting
+                        iconic landmarks and the city’s rich history.</p>
+                    <a href="nyc.html" class="card-button">Learn More</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Travel Explorer. All rights reserved.</p>
+        <nav class="footer-nav">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

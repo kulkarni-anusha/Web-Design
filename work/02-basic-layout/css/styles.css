@@ -1,0 +1,75 @@
+body, html{
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    grid-area: header;
+}
+
+#homepage {
+    display: grid;
+    background-color: pink;
+    grid-template-areas: 
+    "header header"
+    "local-menu main"
+    "footer footer";
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 20% 80%;
+}
+
+.menu {
+    background-color: plum;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-around;
+}
+
+.menu li {
+    display: inline-block;
+    padding: 20px;
+}
+
+.menu li:hover {
+    background-color: rebeccapurple;
+}
+
+.menu li:hover a {
+    color: white;
+}
+
+main {
+    grid-area: main;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+nav.local-menu {
+    grid-area: local-menu;
+    border-right: 1px solid black;
+}
+
+.local-menu li {
+    list-style-type: none;
+    padding: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+nav li:hover {
+    background-color: plum;
+    cursor: pointer;
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+}
+
+footer {
+    grid-area: footer;
+    background-color: plum;
+    padding: 20px;
+} 
+
